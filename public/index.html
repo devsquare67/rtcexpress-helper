@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RTCExpress Helper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo"><i></i><i></i></span> RTCExpress Helper</div>
+    <div class="controls">
+      <label class="mode" title="Compare the first version with the improved one in Sentry">
+        Agent
+        <select id="mode">
+          <option value="v3" selected>v3 · fixed with Sentry</option>
+          <option value="v2">v2 · improved</option>
+          <option value="v1">v1 · first version</option>
+        </select>
+      </label>
+      <button id="new-chat" class="ghost">New chat</button>
+    </div>
+  </header>
+
+  <main id="chat">
+    <section id="welcome">
+      <h1>Ask anything about adding calls or chat with RTCExpress</h1>
+      <p>The agent looks up the official RTCExpress guide, picks the right SDK code and works out pricing. Every step is traced in Sentry.</p>
+      <div class="chips">
+        <button class="chip">How do I add 1:1 video calls to my Flutter app?</button>
+        <button class="chip">Which plan do I need for screen share and 8,000 video minutes a month?</button>
+        <button class="chip">My web app gets invalid_token after an hour. How do I fix it?</button>
+        <button class="chip">How do I make the phone ring when my React Native app is closed?</button>
+      </div>
+    </section>
+  </main>
+
+  <form id="ask">
+    <textarea id="question" rows="1" placeholder="Ask about voice, video, chat, tokens, pricing…" maxlength="2000"></textarea>
+    <button id="send" type="submit">Ask</button>
+  </form>
+  <footer id="footer"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
